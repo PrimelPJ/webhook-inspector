@@ -4,7 +4,7 @@ A local-first tool for capturing, inspecting, and replaying incoming HTTP webhoo
 
 Point your webhook provider at `http://localhost:4000/hook`, open the UI, and watch requests arrive live — headers, body, query params, and all. No accounts, no data leaving your machine.
 
-![Webhook Inspector UI](./docs/preview.png)
+
 
 ---
 
@@ -56,7 +56,6 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:5173](http://localhost:5173).
 
 Your webhook URL is:
 
@@ -80,7 +79,7 @@ curl -X POST http://localhost:4000/hook \
 docker compose up
 ```
 
-UI available at [http://localhost:5173](http://localhost:5173).
+
 
 ---
 
